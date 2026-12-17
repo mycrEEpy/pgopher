@@ -46,7 +46,7 @@ spec:
             - -config=/opt/pgopher/cfg/pgopher.yml
           command:
             - /opt/pgopher/pgopher
-          image: ghcr.io/mycreepy/pgopher:0.7.6
+          image: ghcr.io/mycreepy/pgopher:0.8.0
           livenessProbe:
             httpGet:
               path: /healthz
